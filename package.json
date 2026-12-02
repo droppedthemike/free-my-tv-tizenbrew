@@ -1,0 +1,11 @@
+{
+  "name": "free-my-tv-tizenbrew",
+  "version": "1.5.0",
+  "description": "Free My TV (github.com/simbasjungles/free-my-tv, MIT) repackaged as a TizenBrew app module",
+  "packageType": "app",
+  "appName": "Free My TV",
+  "appPath": "app/index.html",
+  "keys": ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "MediaPlayPause", "Info"],
+  "evaluateScriptOnDocumentStart": false,
+  "files": ["app", "icon.png", "README.md", "LICENSE"]
+}
